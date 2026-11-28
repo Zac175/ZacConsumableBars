@@ -2,6 +2,7 @@
 ## Title: |cff33ff99Zac's Consumable Bars|r
 ## Notes: Flasks, elixirs, food, potions and weapon stones and oils on click bars: one click each, with counts, timers and what is about to run out. Sleeps while ZacUI is switched on: ZacUI has these bars built in.
 ## Author: Zac
+## X-Website: https://zacaddons.com/
 ## Version: 1.0.0
 ## IconTexture: Interface\Icons\INV_Potion_97
 ## SavedVariables: ZacConsumableBarsDB
