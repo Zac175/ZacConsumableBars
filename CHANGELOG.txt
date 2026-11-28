@@ -1,0 +1,4 @@
+v1.0.0
+- First release: ZacUI's consumable, potion and weapon bars by themselves.
+- Counts, cooldowns, running-out warnings, clash groups, your own items and order.
+- Sleeps while ZacUI is on; your bars carry over between the two.
