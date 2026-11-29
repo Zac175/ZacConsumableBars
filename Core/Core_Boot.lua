@@ -50,7 +50,7 @@ local ADDON_NAME, ns = ...
 local ZUI = CreateFrame("Frame", "ZacUIFrame")
 ZUI.skinned = {}
 ZUI.panels  = {}
-ZUI.VERSION = "1.0.0"
+ZUI.VERSION = "1.0.1"
 
 local MEDIA      = "Interface\\AddOns\\ZacConsumableBars\\Media\\"
 local TEX_NORM   = MEDIA .. "normTex"
@@ -62,7 +62,7 @@ local TEX_ARROWL = MEDIA .. "arrowLeft"   -- points left
 local TEX_THUMB  = "Interface\\Buttons\\WHITE8X8"
 local TEX_CHECK  = MEDIA .. "Checkmark"
 local TEX_CHECK_WHITE = MEDIA .. "CheckmarkWhite"   -- a picked tick colour, drawn exactly
-local TEX_ICON   = MEDIA .. "addonIcon"
+local TEX_ICON   = "Interface\\Icons\\INV_Potion_62"
 local FLAT       = "Interface\\Buttons\\WHITE8X8"
 
 -- ZUI.skinned is the fence every skinner checks, so its size is also the

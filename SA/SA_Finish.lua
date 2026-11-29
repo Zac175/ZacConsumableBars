@@ -87,7 +87,7 @@ ev:SetScript("OnEvent", function(self, event, name)
         self:UnregisterEvent("PLAYER_LOGIN")
         if ns.Look and ns.Look.Relatch then ns.Look.Relatch() end
         if ns.ApplyAllMovers then ns.ApplyAllMovers() end
-        Print("v1.0.0 loaded. /zcb opens the settings.")
+        Print("v1.0.1 loaded. /zcb opens the settings.")
     end
 end)
 
