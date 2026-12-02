@@ -4,7 +4,7 @@
 ## Author: Zac
 ## X-Website: https://zacaddons.com/
 ## X-Curse-Project-ID: 1838377
-## Version: 1.0.1
+## Version: 1.0.2
 ## IconTexture: Interface\Icons\INV_Potion_62
 ## SavedVariables: ZacConsumableBarsDB
 ## SavedVariablesPerCharacter: ZacConsumableBarsCharDB
@@ -62,6 +62,7 @@ Bars\Display\CB_Button.lua
 Bars\Core\CB_Voice.lua
 Bars\Display\CB_Bars.lua
 Bars\Import\CB_Import.lua
+Bars\Core\CB_AskAdd.lua
 Bars\Settings\CB_Menu.lua
 Options\Options.lua
 Options\Core\Config_Search.lua

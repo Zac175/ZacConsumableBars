@@ -1,3 +1,7 @@
+v1.0.2
+- The bars can ask to add a consumable they do not know when one lands in your bags.
+- The bars no longer draw over an open window (the game's options, bags, other addons' windows).
+
 v1.0.1
 - New icon: the game's flask.
 - Now on CurseForge.
