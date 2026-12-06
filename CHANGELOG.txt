@@ -1,3 +1,8 @@
+v1.0.4
+- Edit Mode: a bar's box is exactly its buttons, so bars snap together without a gap.
+- Edit Mode: opening a box's settings steps out of Edit Mode, and closing the settings brings you back to it.
+- Edit Mode: the names of boxes keep clear of each other.
+
 v1.0.3
 - Edit Mode: an empty bar shows sample icons while Edit Mode is open, so you can place it.
 - Edit Mode: Redo next to Undo, saved layouts, locked boxes, Ctrl+click to pick several and line them up, and a
