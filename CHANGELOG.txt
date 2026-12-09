@@ -1,3 +1,7 @@
+v1.0.5
+- Settings: undo and redo for the changes you make in the settings window (Ctrl+Z and Ctrl+Y).
+- When it shows: up to three conditions together, and new ones for a party, playing solo, mounted and an enemy target.
+
 v1.0.4
 - Edit Mode: a bar's box is exactly its buttons, so bars snap together without a gap.
 - Edit Mode: opening a box's settings steps out of Edit Mode, and closing the settings brings you back to it.
