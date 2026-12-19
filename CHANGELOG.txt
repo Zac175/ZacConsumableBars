@@ -1,3 +1,14 @@
+v1.0.6
+- Weapon buttons: a staff got no Main Hand button, and no weapon got one on game clients in languages other
+  than English.
+- Stones and oils: the picks in the item settings that changed nothing are gone. Right-click the Main Hand
+  button to pick your stone or oil.
+- WoW Forever: with Windfury on your weapon a stone or oil is offered again (on Forever the two go together),
+  and the consumables list is up to date with what raids use now.
+- Style: an Icons card - how far icons are zoomed in, and the border round their edge and its colour.
+- Classic WoW UI style: borders sit on the very edge of buttons and windows instead of across them.
+- Stack counts keep their black edge on bright icons when Outlined text is off.
+
 v1.0.5
 - Settings: undo and redo for the changes you make in the settings window (Ctrl+Z and Ctrl+Y).
 - When it shows: up to three conditions together, and new ones for a party, playing solo, mounted and an enemy target.
