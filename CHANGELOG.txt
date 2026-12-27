@@ -1,3 +1,7 @@
+v1.0.7
+- The settings window, its menus and Edit Mode open and close with a short fade, and windows rise into place.
+- The bars share one read of your bags, so a busy fight costs less.
+
 v1.0.6
 - Weapon buttons: a staff got no Main Hand button, and no weapon got one on game clients in languages other
   than English.
