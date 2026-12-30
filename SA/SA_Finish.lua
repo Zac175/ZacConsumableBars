@@ -87,7 +87,14 @@ ev:SetScript("OnEvent", function(self, event, name)
         self:UnregisterEvent("PLAYER_LOGIN")
         if ns.Look and ns.Look.Relatch then ns.Look.Relatch() end
         if ns.ApplyAllMovers then ns.ApplyAllMovers() end
-        Print("v1.0.7 loaded. /zcb opens the settings.")
+        -- The login line, once per version: on the first login after an
+        -- install or an update, on any character of the account, then it
+        -- stays out of the chat (ZacConsumableBarsDB.loginLinesVersion).
+        local v = ns.STANDALONE.version
+        if ZacConsumableBarsDB.loginLinesVersion ~= v then
+            ZacConsumableBarsDB.loginLinesVersion = v
+            Print("v" .. v .. " loaded. /zcb opens the settings.")
+        end
     end
 end)
 
